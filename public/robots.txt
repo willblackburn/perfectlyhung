@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /blog/professional-tools-for-picture-hanging.html
 
 Sitemap: https://perfectlyhung.uk/sitemap.xml
 

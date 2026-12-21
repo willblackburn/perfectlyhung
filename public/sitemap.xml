@@ -2,331 +2,355 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://perfectlyhung.uk/</loc>
-    <lastmod>2025-11-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/picture-hanging.html</loc>
-    <lastmod>2025-11-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/curtain-fitting.html</loc>
-    <lastmod>2025-11-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/tv-audiovisual-installation.html</loc>
-    <lastmod>2025-11-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/areas-covered.html</loc>
-    <lastmod>2025-11-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/blog.html</loc>
-    <lastmod>2025-11-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://perfectlyhung.uk/residential-installation.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://perfectlyhung.uk/commercial-installation.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://perfectlyhung.uk/gallery.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://perfectlyhung.uk/terms-conditions.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://perfectlyhung.uk/locations/mayfair.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/marylebone.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/fitzrovia.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/bloomsbury.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/covent-garden.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/soho.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/westminster.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/chelsea.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/kensington.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/south-kensington.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/knightsbridge.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/belgravia.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/notting-hill.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/holland-park.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/earls-court.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/fulham.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/hammersmith.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/chiswick.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/barnes.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/richmond.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/putney.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/wandsworth.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/battersea.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/clapham.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/shepherds-bush.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/hampstead.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/hampstead-heath.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/highgate.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/primrose-hill.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/camden.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/st-johns-wood.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/swiss-cottage.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/kentish-town.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/islington.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/angel.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/stoke-newington.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/crouch-end.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/muswell-hill.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/finchley.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/golders-green.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/barnet.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/maida-vale.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/little-venice.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/kilburn.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/queens-park.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/willesden.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/harrow.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/wembley.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>
   <url>
     <loc>https://perfectlyhung.uk/locations/brent.html</loc>
-    <lastmod>2026-04-02</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>

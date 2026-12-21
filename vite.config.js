@@ -4,6 +4,7 @@ import { viteStaticCopy } from "vite-plugin-static-copy";
 
 export default defineConfig({
   root: "public",
+  appType: "mpa",
   plugins: [
     viteStaticCopy({
       targets: [
@@ -16,7 +17,7 @@ export default defineConfig({
           dest: ".",
         },
         {
-          src: "img/*-modal.webp",
+          src: "img/**/*",
           dest: "img",
         },
       ],
@@ -90,6 +91,7 @@ export default defineConfig({
         "locations-brent": resolve(__dirname, "public/locations/brent.html"),
         gallery: resolve(__dirname, "public/gallery.html"),
         blog: resolve(__dirname, "public/blog.html"),
+        "not-found": resolve(__dirname, "public/404.html"),
       },
     },
   },
