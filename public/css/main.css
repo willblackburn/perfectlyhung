@@ -46,6 +46,20 @@ Site Design By Will Blackburn. coda4.com */
   --font-clamp-icon: clamp(1.7rem, 1rem + 1vw, 2.8rem);
 
   --container-padding: 0 3.2vw;
+
+  /* Media overlay. One place to grade photographs across the site. */
+  --media-mix-color: var(--bg);
+  --media-mix-strength-light: 26%;
+  --media-mix-strength-dark: 44%;
+  --media-mix-strength: var(--media-mix-strength-dark);
+  --media-mix-blend: soft-light;
+  --media-mix-saturate: 0.96;
+  --media-mix-contrast: 1.05;
+
+  /* Shared darkness for full-bleed background imagery. */
+  --background-image-darkness-light: 12%;
+  --background-image-darkness-dark: 15%;
+  --background-image-darkness: var(--background-image-darkness-dark);
 }
 
 @media (prefers-color-scheme: light) {
@@ -53,6 +67,8 @@ Site Design By Will Blackburn. coda4.com */
     --text: var(--text-light);
     --bg: var(--bg-light);
     --inverted: var(--inverted-light);
+    --media-mix-strength: var(--media-mix-strength-light);
+    --background-image-darkness: var(--background-image-darkness-light);
     --fontweight-p: 400;
     --fontweight-p2: 500;
     --fontweight-h1: 800;
@@ -73,6 +89,8 @@ Site Design By Will Blackburn. coda4.com */
     --text: var(--text-dark);
     --bg: var(--bg-dark);
     --inverted: var(--inverted-dark);
+    --media-mix-strength: var(--media-mix-strength-dark);
+    --background-image-darkness: var(--background-image-darkness-dark);
     --fontweight-p: 200;
     --fontweight-p2: 200;
     --fontweight-h1: 800;
@@ -92,6 +110,8 @@ Site Design By Will Blackburn. coda4.com */
   --text: var(--text-dark);
   --bg: var(--bg-dark);
   --inverted: var(--inverted-dark);
+  --media-mix-strength: var(--media-mix-strength-dark);
+  --background-image-darkness: var(--background-image-darkness-dark);
   --fontweight-p: 200;
   --fontweight-p2: 200;
   --fontweight-h1: 800;
@@ -110,6 +130,8 @@ Site Design By Will Blackburn. coda4.com */
   --text: var(--text-light);
   --bg: var(--bg-light);
   --inverted: var(--inverted-light);
+  --media-mix-strength: var(--media-mix-strength-light);
+  --background-image-darkness: var(--background-image-darkness-light);
   --fontweight-p: 400;
   --fontweight-p2: 500;
   --fontweight-h1: 800;
@@ -1111,10 +1133,90 @@ a {
 }
 
 /*-------------------------------------------------------------------------------
+    Media overlay
+    Change --media-mix-* and --background-image-darkness to grade every photo.
+-------------------------------------------------------------------------------*/
+
+.media-mix,
+.location-image,
+.service-image,
+.service-detail-intro-image,
+.service-detail-benefits-image,
+.blog-article-image,
+.featured-image-container,
+.grid-item:not(.gallery-grid-intro):not(.gallery-grid-cta) {
+  position: relative;
+  isolation: isolate;
+}
+
+.media-mix::after,
+.location-image::after,
+.service-image::after,
+.service-detail-intro-image::after,
+.service-detail-benefits-image::after,
+.blog-article-image::after,
+.featured-image-container::after,
+.grid-item:not(.gallery-grid-intro):not(.gallery-grid-cta)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: color-mix(in srgb, var(--media-mix-color) var(--media-mix-strength), transparent);
+  mix-blend-mode: var(--media-mix-blend);
+}
+
+.media-mix img,
+.media-mix video,
+.location-image img,
+.service-image img,
+.service-detail-intro-image img,
+.service-detail-benefits-image img,
+.service-detail-wall-item img,
+.blog-article-image img,
+.featured-image-container img,
+.thumbnail-grid img,
+.grid-item:not(.gallery-grid-intro):not(.gallery-grid-cta) img {
+  filter: saturate(var(--media-mix-saturate)) contrast(var(--media-mix-contrast));
+}
+
+.background-image-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: color-mix(in srgb, black var(--background-image-darkness), transparent);
+}
+
+.hero-background::after,
+.area-hero::after,
+.about-image::after,
+.areas-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: color-mix(in srgb, black var(--background-image-darkness), transparent);
+}
+
+.hero-background,
+.about-image {
+  filter: saturate(var(--media-mix-saturate)) contrast(var(--media-mix-contrast));
+}
+
+.about-image,
+.areas-bg {
+  position: relative;
+  isolation: isolate;
+}
+
+/*-------------------------------------------------------------------------------
     Heroes
 -------------------------------------------------------------------------------*/
 
 .hero-container {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -1123,7 +1225,7 @@ a {
   width: 100%;
   padding: var(--container-padding);
   padding-bottom: 3vh;
-  z-index: 990;
+  z-index: 2;
 }
 
 .hero {
@@ -1143,7 +1245,6 @@ a {
   background-position: 32% 50%;
   background-repeat: no-repeat;
   background-size: cover;
-  filter: brightness(90%);
   z-index: 0;
 }
 
@@ -1188,7 +1289,6 @@ a {
   background-position: 32% 50%;
   background-repeat: no-repeat;
   background-size: cover;
-  filter: brightness(80%);
 }
 
 @media all and (max-width: 30rem) {
