@@ -3421,14 +3421,29 @@ input[type="checkbox"]:checked ~ .gallery-container .grid {
   background: rgba(0, 0, 0, 0.05);
   overflow: hidden;
   position: relative;
+  isolation: isolate;
   box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.08);
 }
 
-.locations-map iframe {
+.locations-map iframe,
+#locations-map {
   width: 100%;
   height: 100%;
   border: 0;
   display: block;
+}
+
+#locations-map .leaflet-control-zoom a {
+  color: var(--brandcolor1);
+}
+
+#locations-map .leaflet-control-zoom-out.leaflet-disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+#locations-map .leaflet-control-attribution {
+  font-size: 0.65rem;
 }
 
 .locations-list {

@@ -63,6 +63,7 @@
     <!-- Animate On Scroll AOS -->
 
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
@@ -628,12 +629,7 @@
 
         <div class="locations-grid">
           <div class="locations-map" data-aos="fade-right" aria-label="Map of London service area">
-            <iframe
-              title="London map"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=-0.5104%2C51.2868%2C0.334%2C51.6919&layer=mapnik"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-            ></iframe>
+            <div id="locations-map" role="img" aria-label="Map of Greater London with the service area marked"></div>
           </div>
 
           <div class="locations-list" data-aos="fade-left">
@@ -1114,6 +1110,8 @@
 
     <!-- Vite Entry Point -->
     <script type="module" src="/js/main.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script type="module" src="/js/locations-map.js"></script>
 
     <!-- Reviews Modal Script -->
     <script>
